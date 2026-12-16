@@ -17,4 +17,4 @@ CCPA_PATTERNS = {
 }
 # Patterns FeeWatch can detect automatically from a checkout flow. The rest need a human reviewer.
 AUTOMATED = ["drip_pricing", "basket_sneaking", "false_urgency", "confirm_shaming",
-             "subscription_trap", "trick_question", "nagging", "bait_and_switch", "forced_action"]
+             "subscription_trap", "trick_question", "nagging", "bait_and_switch"]

@@ -7,7 +7,7 @@ India's e-retail market was about $60B in 2024 and is projected at $170–190B b
 ## What it does
 1. **Crawls** a scripted product → cart → bill-summary flow with Playwright (public pages only, robots.txt respected, never signs in or pays), reloading the product page to test countdowns.
 2. **Extracts** prices, fee lines, totals, checkboxes, timers, scarcity claims, decline-button wording and pop-ups.
-3. **Detects** 9 of the 13 CCPA patterns automatically:
+3. **Detects** 8 of the 13 CCPA patterns automatically:
 
 | CCPA pattern | Signal |
 |---|---|
@@ -19,7 +19,6 @@ India's e-retail market was about $60B in 2024 and is projected at $170–190B b
 | Trick question | Double-negative checkbox wording |
 | Nagging | Repeated pop-ups across the flow |
 | Bait and switch | Cart price differs from the product page |
-| Forced action | Flagged for manual review |
 
 4. **Reports:** a one-page HTML audit per brand and a benchmark CSV across brands.
 
@@ -46,5 +45,5 @@ To audit a real site, copy `sites/TEMPLATE.json`, fill in the public product URL
 
 ## Limits
 - Indicators for review, not legal findings. Every finding should be checked by a person before it is shared.
-- 4 of the 13 patterns (disguised ads, SaaS billing, rogue malware, interface interference) need manual review.
+- 5 of the 13 patterns (forced action, disguised ads, SaaS billing, rogue malware, interface interference) need manual review.
 - Site layouts vary; each site needs its own selectors in a small JSON file.
