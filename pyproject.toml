@@ -1,0 +1,16 @@
+[project]
+name = "feewatch"
+version = "0.1.0"
+description = "Audit e-commerce checkouts for hidden fees and CCPA dark patterns"
+requires-python = ">=3.10"
+dependencies = ["beautifulsoup4>=4.12", "playwright>=1.44"]
+
+[project.scripts]
+feewatch = "feewatch.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

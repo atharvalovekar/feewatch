@@ -1,0 +1,7 @@
+{"name": "brand_name",
+ "start_url": "https://www.example.com/",
+ "user_added": ["exact product name you add"],
+ "steps": [{"goto": "/path/to/product", "stage": "product"},
+           {"reload": true, "wait_s": 30, "stage": "product_reload"},
+           {"click": "CSS selector of Add to cart", "stage": "cart"},
+           {"click": "CSS selector of the button that opens the bill summary", "stage": "checkout"}]}

@@ -1,0 +1,5 @@
+{"name": "demo_clean", "start_url": "demo:clean", "user_added": ["Party Snack Pack"],
+ "steps": [{"goto": "product.html", "stage": "product"},
+           {"reload": true, "wait_s": 2, "stage": "product_reload"},
+           {"click": "#add", "stage": "cart"},
+           {"click": "#checkout", "stage": "checkout"}]}
