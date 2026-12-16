@@ -1,5 +1,9 @@
 # FeeWatch
 
+[![CI](https://github.com/atharvalovekar/feewatch/actions/workflows/ci.yml/badge.svg)](https://github.com/atharvalovekar/feewatch/actions/workflows/ci.yml)
+
+Python 3.12 · Playwright · BeautifulSoup
+
 **Find hidden fees and dark patterns in Indian e-commerce and quick-commerce checkouts.**
 
 India's e-retail market was about $60B in 2024 and is projected at $170–190B by 2030, with quick commerce growing over 40% a year (Bain & Flipkart). Fees that appear only at checkout (platform, handling, small-cart, rain fees) have grown with it. The Central Consumer Protection Authority (CCPA) named 13 dark patterns in its 2023 guidelines, asked platforms to self-audit in June 2025, and fined nine platforms in Aug 2026. There is still no public, repeatable way to measure how a checkout behaves. FeeWatch is one.
